@@ -1,0 +1,39 @@
+{
+  "name": "order-self-confession-generator",
+  "version": "1.0.0",
+  "description": "医嘱自白书生成器 - 用LLM生成医嘱的第一人称\"内心独白\"，让医嘱主动提出对剂量、配伍、跨科冲突的疑虑",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "node --loader ts-node/esm src/index.ts",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "lint": "eslint src --ext .ts"
+  },
+  "keywords": [
+    "medical",
+    "order",
+    "llm",
+    "confession",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "echarts": "^6.0.0",
+    "openai": "^4.47.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.12.7",
+    "@typescript-eslint/eslint-plugin": "^7.7.0",
+    "@typescript-eslint/parser": "^7.7.0",
+    "eslint": "^8.57.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

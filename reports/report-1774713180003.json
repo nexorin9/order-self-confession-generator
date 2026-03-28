@@ -1,0 +1,337 @@
+{
+  "analysisResult": {
+    "patientResults": [
+      {
+        "patientId": "P001",
+        "patientName": "张三",
+        "conflicts": [],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 0,
+        "lowSeverityCount": 0,
+        "totalConflicts": 0,
+        "averageScore": 0,
+        "maxScore": 0
+      },
+      {
+        "patientId": "P002",
+        "patientName": "李四",
+        "conflicts": [],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 0,
+        "lowSeverityCount": 0,
+        "totalConflicts": 0,
+        "averageScore": 0,
+        "maxScore": 0
+      },
+      {
+        "patientId": "P003",
+        "patientName": "王五",
+        "conflicts": [],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 0,
+        "lowSeverityCount": 0,
+        "totalConflicts": 0,
+        "averageScore": 0,
+        "maxScore": 0
+      },
+      {
+        "patientId": "P004",
+        "patientName": "赵六",
+        "conflicts": [],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 0,
+        "lowSeverityCount": 0,
+        "totalConflicts": 0,
+        "averageScore": 0,
+        "maxScore": 0
+      },
+      {
+        "patientId": "P005",
+        "patientName": "孙七",
+        "conflicts": [
+          {
+            "id": "conflict_1774713180001_16w850v",
+            "source": "剂量",
+            "type": "同类药品累积",
+            "severity": "中危",
+            "description": "同类药品「NSAIDs」使用超过1种：布洛芬缓释胶囊、塞来昔布胶囊",
+            "drugs": [
+              "布洛芬缓释胶囊",
+              "塞来昔布胶囊"
+            ],
+            "departments": [],
+            "orderItems": [
+              {
+                "patientId": "P005",
+                "patientName": "孙七",
+                "gender": "男",
+                "age": 68,
+                "department": "骨科",
+                "doctor": "吴主任",
+                "admissionDate": "2026-03-23",
+                "orders": [
+                  {
+                    "orderId": "O014",
+                    "drugName": "布洛芬缓释胶囊",
+                    "dosage": 300,
+                    "unit": "mg",
+                    "frequency": "bid",
+                    "route": "口服",
+                    "startTime": "2026-03-23 08:00",
+                    "department": "骨科",
+                    "doctor": "吴主任"
+                  },
+                  {
+                    "orderId": "O015",
+                    "drugName": "塞来昔布胶囊",
+                    "dosage": 200,
+                    "unit": "mg",
+                    "frequency": "qd",
+                    "route": "口服",
+                    "startTime": "2026-03-23 08:00",
+                    "department": "骨科",
+                    "doctor": "吴主任"
+                  },
+                  {
+                    "orderId": "O016",
+                    "drugName": "甲氨蝶呤片",
+                    "dosage": 10,
+                    "unit": "mg",
+                    "frequency": "qw",
+                    "route": "口服",
+                    "startTime": "2026-03-23 08:00",
+                    "department": "骨科",
+                    "doctor": "吴主任"
+                  }
+                ]
+              }
+            ],
+            "originalConflict": {
+              "type": "同类药品累积",
+              "severity": "中危",
+              "description": "同类药品「NSAIDs」使用超过1种：布洛芬缓释胶囊、塞来昔布胶囊",
+              "drugs": [
+                "布洛芬缓释胶囊",
+                "塞来昔布胶囊"
+              ],
+              "orderItems": [
+                {
+                  "orderId": "O014",
+                  "drugName": "布洛芬缓释胶囊",
+                  "dosage": 300,
+                  "unit": "mg",
+                  "frequency": "bid",
+                  "route": "口服",
+                  "startTime": "2026-03-23 08:00",
+                  "department": "骨科",
+                  "doctor": "吴主任"
+                },
+                {
+                  "orderId": "O015",
+                  "drugName": "塞来昔布胶囊",
+                  "dosage": 200,
+                  "unit": "mg",
+                  "frequency": "qd",
+                  "route": "口服",
+                  "startTime": "2026-03-23 08:00",
+                  "department": "骨科",
+                  "doctor": "吴主任"
+                }
+              ],
+              "suggestion": "同一患者同时使用多种NSAIDs增加胃肠道和心血管风险",
+              "score": 60
+            },
+            "score": 80,
+            "suggestion": "同一患者同时使用多种NSAIDs增加胃肠道和心血管风险"
+          }
+        ],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 1,
+        "lowSeverityCount": 0,
+        "totalConflicts": 1,
+        "averageScore": 80,
+        "maxScore": 80
+      },
+      {
+        "patientId": "P006",
+        "patientName": "周八",
+        "conflicts": [
+          {
+            "id": "conflict_1774713180001_kyj5eus",
+            "source": "配伍",
+            "type": "输液体外配伍",
+            "severity": "中危",
+            "description": "甘露醇注射液与地塞米松磷酸钠注射液混合可能析出结晶",
+            "drugs": [
+              "甘露醇注射液",
+              "地塞米松磷酸钠注射液"
+            ],
+            "departments": [],
+            "orderItems": [
+              {
+                "patientId": "P006",
+                "patientName": "周八",
+                "gender": "男",
+                "age": 52,
+                "department": "神经内科",
+                "doctor": "郑主任",
+                "admissionDate": "2026-03-24",
+                "orders": [
+                  {
+                    "orderId": "O017",
+                    "drugName": "甘露醇注射液",
+                    "dosage": 250,
+                    "unit": "ml",
+                    "frequency": "q8h",
+                    "route": "静脉滴注",
+                    "startTime": "2026-03-24 08:00",
+                    "department": "神经内科",
+                    "doctor": "郑主任"
+                  },
+                  {
+                    "orderId": "O018",
+                    "drugName": "地塞米松磷酸钠注射液",
+                    "dosage": 10,
+                    "unit": "mg",
+                    "frequency": "qd",
+                    "route": "静脉注射",
+                    "startTime": "2026-03-24 08:00",
+                    "department": "神经内科",
+                    "doctor": "郑主任"
+                  }
+                ]
+              }
+            ],
+            "originalConflict": {
+              "type": "输液体外配伍",
+              "severity": "中危",
+              "description": "甘露醇注射液与地塞米松磷酸钠注射液混合可能析出结晶",
+              "drugs": [
+                "甘露醇注射液",
+                "地塞米松磷酸钠注射液"
+              ],
+              "orderItems": [
+                {
+                  "orderId": "O017",
+                  "drugName": "甘露醇注射液",
+                  "dosage": 250,
+                  "unit": "ml",
+                  "frequency": "q8h",
+                  "route": "静脉滴注",
+                  "startTime": "2026-03-24 08:00",
+                  "department": "神经内科",
+                  "doctor": "郑主任"
+                },
+                {
+                  "orderId": "O018",
+                  "drugName": "地塞米松磷酸钠注射液",
+                  "dosage": 10,
+                  "unit": "mg",
+                  "frequency": "qd",
+                  "route": "静脉注射",
+                  "startTime": "2026-03-24 08:00",
+                  "department": "神经内科",
+                  "doctor": "郑主任"
+                }
+              ],
+              "mechanism": "地塞米松在甘露醇溶液中溶解度降低，可能析出结晶",
+              "suggestion": "如需联用应分开输注，或在输注甘露醇前后冲洗输液管路。",
+              "score": 60
+            },
+            "score": 80,
+            "suggestion": "如需联用应分开输注，或在输注甘露醇前后冲洗输液管路。"
+          }
+        ],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 1,
+        "lowSeverityCount": 0,
+        "totalConflicts": 1,
+        "averageScore": 80,
+        "maxScore": 80
+      },
+      {
+        "patientId": "P007",
+        "patientName": "吴九",
+        "conflicts": [],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 0,
+        "lowSeverityCount": 0,
+        "totalConflicts": 0,
+        "averageScore": 0,
+        "maxScore": 0
+      },
+      {
+        "patientId": "P008",
+        "patientName": "郑十",
+        "conflicts": [],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 0,
+        "lowSeverityCount": 0,
+        "totalConflicts": 0,
+        "averageScore": 0,
+        "maxScore": 0
+      },
+      {
+        "patientId": "P009",
+        "patientName": "冯十一",
+        "conflicts": [],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 0,
+        "lowSeverityCount": 0,
+        "totalConflicts": 0,
+        "averageScore": 0,
+        "maxScore": 0
+      },
+      {
+        "patientId": "P010",
+        "patientName": "陈十二",
+        "conflicts": [],
+        "highSeverityCount": 0,
+        "mediumSeverityCount": 0,
+        "lowSeverityCount": 0,
+        "totalConflicts": 0,
+        "averageScore": 0,
+        "maxScore": 0
+      }
+    ],
+    "statistics": {
+      "totalPatients": 10,
+      "patientsWithConflicts": 2,
+      "totalConflicts": 2,
+      "bySource": {
+        "剂量": 1,
+        "配伍": 1,
+        "跨科": 0
+      },
+      "byType": {
+        "同类药品累积": 1,
+        "输液体外配伍": 1
+      },
+      "bySeverity": {
+        "高危": 0,
+        "中危": 2,
+        "低危": 0
+      },
+      "byDepartment": {},
+      "highRiskPatients": 2
+    },
+    "highRiskPatients": [],
+    "analysisTime": 5
+  },
+  "config": {
+    "input": "data/sample-orders.csv",
+    "output": "reports/",
+    "format": "json",
+    "mockMode": true
+  },
+  "header": {
+    "generatedAt": "2026-03-28T15:53:00.003Z",
+    "totalPatients": 10,
+    "patientsWithConflicts": 2,
+    "totalConflicts": 2,
+    "highSeverityCount": 0,
+    "mediumSeverityCount": 2,
+    "lowSeverityCount": 0,
+    "analysisTime": 5
+  }
+}
